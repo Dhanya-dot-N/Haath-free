@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111111">
+  <title>Hath Free</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <h1>Hath Free</h1>
+      <button id="reset" class="link" type="button">Reset demo</button>
+    </div>
+    <div class="chips" id="statusChips" aria-label="Service status"></div>
+  </header>
+
+  <main id="board" aria-label="Job board"></main>
+
+  <section id="dock" aria-label="Voice assistant">
+    <div id="panel" aria-live="polite">
+      <div id="transcript" class="transcript"></div>
+      <div id="assistant" class="assistant"></div>
+      <div id="actions" class="actions"></div>
+    </div>
+    <div class="microw">
+      <div id="langs" class="langs" hidden>
+        <button type="button" data-lang="en-IN" class="lang on">EN</button>
+        <button type="button" data-lang="hi-IN" class="lang">हिं</button>
+        <button type="button" data-lang="kn-IN" class="lang">ಕನ್ನಡ</button>
+      </div>
+      <button id="mic" type="button" aria-label="Tap to speak">
+        <svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="9" y="2" width="6" height="12" rx="3" fill="currentColor"/>
+          <path d="M5 11a7 7 0 0 0 14 0"/>
+          <path d="M12 18v4"/>
+        </svg>
+      </button>
+      <div id="miclabel" class="miclabel">Tap to speak</div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
